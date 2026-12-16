@@ -1,0 +1,208 @@
+class ExtendedAdhkarItem {
+  final String id;
+  final String category;
+  final String title;
+  final String arabic;
+  final String translit;
+  final String somali;
+  final String english;
+  final String reference;
+  final int count;
+
+  const ExtendedAdhkarItem({
+    required this.id,
+    required this.category,
+    required this.title,
+    required this.arabic,
+    required this.translit,
+    required this.somali,
+    required this.english,
+    required this.reference,
+    required this.count,
+  });
+}
+
+const List<String> adhkarCategories = [
+  'Dhammaan',
+  'Subax (Sabax)',
+  'Fiid (Masaa)',
+  'Salaadda Kadib',
+  'Hurdada Kahor',
+  'Toosidda',
+  'Masjidka',
+  'Cuntada',
+  'Guud',
+];
+
+const List<ExtendedAdhkarItem> allAdhkar = [
+  ExtendedAdhkarItem(
+    id: 'm_kursi',
+    category: 'Subax (Sabax)',
+    title: 'Aayatul Kursi',
+    arabic:
+        'اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ',
+    translit: 'Allaahu laa ilaaha illaa huwal xayyul qayyuum...',
+    somali: 'Qofkii subaxda akhriya waxaa laga ilaaliyaa shaydaanka ilaa fiidka.',
+    english: 'Allah — there is no deity except Him, the Ever-Living, the Sustainer of existence.',
+    reference: 'Al-Baqarah 2:255 (An-Nasa\'i, Al-Hakim)',
+    count: 1,
+  ),
+  ExtendedAdhkarItem(
+    id: 'm_sayyid',
+    category: 'Subax (Sabax)',
+    title: 'Sayyidul Istighfaar',
+    arabic:
+        'اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَٰهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ',
+    translit: 'Allaahumma anta rabbii laa ilaaha illaa ant, khalaqtanii wa ana cabduk...',
+    somali: 'Allahow adigaa Rabbigay ah, ilaah kale ma jiro adiga mooyee. Waad i abuurtay, anigana addoonkaaga ayaan ahay, ballankaagii iyo heshiiskaagii waan ku sugnahay intii awooddayda ah. Waxaan kaa magan galayaa sharka wixii aan sameeyay. Waxaan qirayaa nicmadaada iigu jirta, waxaan qirayaa dambigayga, ii dambi dhaaf, maxaa yeelay adiga mooyee cid dambiyada dhaafta ma jirto.',
+    english: 'O Allah, You are my Lord, none has the right to be worshipped except You. Forgive me.',
+    reference: 'Sahih al-Bukhari 6306',
+    count: 1,
+  ),
+  ExtendedAdhkarItem(
+    id: 'm_bismillah',
+    category: 'Subax (Sabax)',
+    title: 'Bismillaahil-ladhii Laa Yadurru',
+    arabic:
+        'بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ',
+    translit: 'Bismillaahil-ladhii laa yadurru macasmihii shay\'un fil ardi wa laa fis-samaa\'i wa huwas-samiicul caliim',
+    somali: 'Magaca Allah ayaan ku bilaabayaa kan aanay waxba dhibin magaciisa dhulka iyo samadaba.',
+    english: 'In the name of Allah with whose name nothing on earth or in heaven can cause harm.',
+    reference: 'Abu Dawud 5088, At-Tirmidhi 3388',
+    count: 3,
+  ),
+  ExtendedAdhkarItem(
+    id: 'e_bismillah',
+    category: 'Fiid (Masaa)',
+    title: 'Bismillaahil-ladhii Laa Yadurru',
+    arabic:
+        'بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ',
+    translit: 'Bismillaahil-ladhii laa yadurru macasmihii shay\'un fil ardi wa laa fis-samaa\'i wa huwas-samiicul caliim',
+    somali: 'Magaca Allah ayaan ku bilaabayaa kan aanay waxba dhibin magaciisa dhulka iyo samadaba, isagaana ah Maqlaha, Wax-og.',
+    english: 'In the name of Allah with whose name nothing on earth or in heaven can cause harm, and He is the All-Hearing, All-Knowing.',
+    reference: 'Abu Dawud 5088, At-Tirmidhi 3388',
+    count: 3,
+  ),
+  ExtendedAdhkarItem(
+    id: 'e_amsaynaa',
+    category: 'Fiid (Masaa)',
+    title: 'Amsaynaa wa Amsal Mulku Lillaah',
+    arabic:
+        'أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ',
+    translit: 'Amsaynaa wa amsal mulku lillaah, walxamdulillaah, laa ilaaha illallaahu waxdahuu laa shariika lah',
+    somali: 'Waan galabaysannay iyadoo boqortooyadu Allah u sugnaatay, mahadna Allah ayaa iska leh.',
+    english: 'We have reached the evening and the dominion belongs to Allah, and all praise is for Allah.',
+    reference: 'Sahih Muslim 2723',
+    count: 1,
+  ),
+  ExtendedAdhkarItem(
+    id: 'e_acuudhu',
+    category: 'Fiid (Masaa)',
+    title: 'Acuudhu bi Kalimaatillaahit-Taammaat',
+    arabic: 'أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ',
+    translit: 'Acuudhu bi kalimaatillaahit-taammaati min sharri maa khalaq',
+    somali: 'Waxaan ka magan galayaa erayada Allah ee dhammaystiran sharka wixii uu abuuray.',
+    english: 'I seek refuge in the perfect words of Allah from the evil of what He has created.',
+    reference: 'Sahih Muslim 2709, At-Tirmidhi 3604',
+    count: 3,
+  ),
+  ExtendedAdhkarItem(
+    id: 'ap_istighfar',
+    category: 'Salaadda Kadib',
+    title: 'Astaghfirullaah (Salaadda Kadib)',
+    arabic: 'أَسْتَغْفِرُ اللَّهَ (ثَلَاثًا) اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ، تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ',
+    translit: 'Astaghfirullaah (3x). Allaahumma antas-salaam wa minkas-salaam, tabaarakta yaa dhal jalaali wal ikraam',
+    somali: 'Allah ayaan dambi dhaaf weydiisanayaa (3 jeer). Allahow adigaa nabad ah, nabaduna xaggaaga ayay ka timaaddaa.',
+    english: 'I seek forgiveness from Allah (3x). O Allah, You are Peace and from You comes peace.',
+    reference: 'Sahih Muslim 591',
+    count: 3,
+  ),
+  ExtendedAdhkarItem(
+    id: 'ap_tasbih',
+    category: 'Salaadda Kadib',
+    title: 'Tasbiixda Salaadda Kadib',
+    arabic: 'سُبْحَانَ اللَّهِ (٣٣) الْحَمْدُ لِلَّهِ (٣٣) اللَّهُ أَكْبَرُ (٣٣)',
+    translit: 'Subxaanallaah (33), Alxamdulillaah (33), Allaahu Akbar (33)',
+    somali: 'Subxaanallaah 33, Alxamdulillaah 33, Allaahu Akbar 33 (kadib Laa ilaaha illallaah...).',
+    english: 'Glory be to Allah (33), Praise be to Allah (33), Allah is the Greatest (33).',
+    reference: 'Sahih Muslim 597',
+    count: 33,
+  ),
+  ExtendedAdhkarItem(
+    id: 'sl_bismika',
+    category: 'Hurdada Kahor',
+    title: 'Ducada Hurdada',
+    arabic: 'بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا',
+    translit: 'Bismika Allaahumma amuutu wa axyaa',
+    somali: 'Allahow magacaaga ayaan ku dhimanayaa oo ku noolaanayaa.',
+    english: 'In Your name, O Allah, I die and I live.',
+    reference: 'Sahih al-Bukhari 6324',
+    count: 1,
+  ),
+  ExtendedAdhkarItem(
+    id: 'wk_alhamdulillah',
+    category: 'Toosidda',
+    title: 'Ducada Toosidda',
+    arabic: 'الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ',
+    translit: 'Alxamdulillaahil ladhii axyaanaa bacda maa amaatanaa wa ilayhin nushuur',
+    somali: 'Mahad Allah ayaa leh oo na soo nooleeyey markuu na dilay kadib, isagaana loo soo bixi doonaa.',
+    english: 'All praise is for Allah who gave us life after causing us to die, and to Him is the resurrection.',
+    reference: 'Sahih al-Bukhari 6312',
+    count: 1,
+  ),
+  ExtendedAdhkarItem(
+    id: 'mq_enter',
+    category: 'Masjidka',
+    title: 'Gelidda Masjidka',
+    arabic: 'اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ',
+    translit: 'Allaahummaf-tax lii abwaaba raxmatik',
+    somali: 'Allahow albaabbada naxariistaada ii fur.',
+    english: 'O Allah, open the gates of Your mercy for me.',
+    reference: 'Sahih Muslim 713',
+    count: 1,
+  ),
+  ExtendedAdhkarItem(
+    id: 'mq_leave',
+    category: 'Masjidka',
+    title: 'Ka Bixidda Masjidka',
+    arabic: 'اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ',
+    translit: 'Allaahumma innii as\'aluka min fadlik',
+    somali: 'Allahow waxaan ku weydiisanayaa deeqdaada.',
+    english: 'O Allah, I ask You from Your bounty.',
+    reference: 'Sahih Muslim 713',
+    count: 1,
+  ),
+  ExtendedAdhkarItem(
+    id: 'fd_before',
+    category: 'Cuntada',
+    title: 'Cuntada Kahor',
+    arabic: 'بِسْمِ اللَّهِ',
+    translit: 'Bismillaah',
+    somali: 'Magaca Allah ayaan ku bilaabayaa.',
+    english: 'In the name of Allah.',
+    reference: 'Sahih al-Bukhari 5376',
+    count: 1,
+  ),
+  ExtendedAdhkarItem(
+    id: 'fd_after',
+    category: 'Cuntada',
+    title: 'Cuntada Kadib',
+    arabic: 'الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا وَجَعَلَنَا مُسْلِمِينَ',
+    translit: 'Alxamdulillaahil ladhii atcamanaa wa saqaanaa wa jacalanaa muslimiin',
+    somali: 'Mahad Allah ayaa leh oo na quudiyey, na waraabiyey, noona yeelay muslimiin.',
+    english: 'All praise is due to Allah who fed us, gave us drink, and made us Muslims.',
+    reference: 'Abu Dawud 3850, At-Tirmidhi 3457',
+    count: 1,
+  ),
+  ExtendedAdhkarItem(
+    id: 'gn_kalimataan',
+    category: 'Guud',
+    title: 'Subxaanallaahi wa Bixamdihi, Subxaanallaahil Cadiim',
+    arabic: 'سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ',
+    translit: 'Subxaanallaahi wa bixamdihi, Subxaanallaahil Cadiim',
+    somali: 'Laba eray oo carabka ku fudud, miisaankana ku culus, Allahna jecel yahay.',
+    english: 'Two words light on the tongue, heavy on the scale, beloved to the Most Merciful.',
+    reference: 'Sahih al-Bukhari 6406, Sahih Muslim 2694',
+    count: 100,
+  ),
+];

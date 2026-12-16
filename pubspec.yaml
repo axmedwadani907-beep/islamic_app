@@ -1,0 +1,42 @@
+name: diini_app
+description: JABRA Islamic App - Complete Islamic Companion (Quran, Audio, Tafsir, Prayer Times, Qibla, Adhkar, Duas, Tasbih, Knowledge, Ramadan, Zakat, and Notifications).
+publish_to: 'none'
+version: 3.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.2
+  sqflite: ^2.4.1
+  path: ^1.9.0
+  path_provider: ^2.1.5
+  http: ^1.2.2
+  just_audio: ^0.9.42
+  adhan: ^2.0.0+1
+  flutter_local_notifications: ^17.2.3
+  timezone: ^0.9.4
+  geolocator: ^13.0.2
+  flutter_compass: ^0.8.1
+  share_plus: ^10.1.2
+  flutter_svg: ^2.6.0
+  archive: ^4.7.1
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/mushaf/pages/
+    - assets/mushaf/index/by-page/
+    - assets/mushaf/index/surahs.json
+    - assets/mushaf/index/pages.json
+    - assets/mushaf/LICENSE
+    - assets/mushaf/NOTICE.md
+    - assets/mushaf/VERSION.json
